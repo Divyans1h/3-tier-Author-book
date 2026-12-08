@@ -296,7 +296,7 @@ function BooksPage() {
     <div className='h-screen font-mono p-4'>
       <header className='relative py-2 border-b'>
         <Button size='large' className='rounded-none absolute'>
-          <Link to={`/`}>⬅️ MultiCloud with Devops by VEERA Nareshit Dashboard</Link>
+          <Link to={`/`}>⬅️ Author & Book Management Dashboard</Link>
         </Button>
         <h1 className='text-center font-bold text-5xl'>MANAGE BOOKS</h1>
       </header>
