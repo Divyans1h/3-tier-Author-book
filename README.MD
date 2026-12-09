@@ -234,7 +234,8 @@ Create two EC2 instances.
 | Security Group | launch-wizard-1 |
 | Key Pair | Create or select RSA key pair |
 
-
+ALL SERVER RUNNING 
+![RUNNIGN-SERVER](images/all-ec2-running.png)
 
 Download the RSA private key to your laptop and keep it secure.
 
@@ -268,7 +269,7 @@ Download the RSA private key to your laptop and keep it secure.
 2. Click **Create Load Balancer**.
 3. Select **Application Load Balancer**.
 4. Configure the load balancer:
-
+![lb-confi](images/ALB-configuration2.png)
 | Setting | Value |
 |---|---|
 | Load Balancer name | my-LB |
