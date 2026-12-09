@@ -245,13 +245,13 @@ Download the RSA private key to your laptop and keep it secure.
 # 7. Create Target Group and Application Load Balancer
 
 ## Step 1: Create Target Group
-
+![TG-CREATE](images/TG-configuration1.png)
 1. Open the **AWS Management Console**.
 2. Search for **EC2**.
 3. In the left navigation pane, select **Target Groups** under **Load Balancing**.
 4. Click **Create target group**.
 5. Configure the target group:
-
+![tg-confi](images/TG-configuration2.png)
 | Setting | Value |
 |---|---|
 | Target type | Instances |
@@ -263,7 +263,7 @@ Download the RSA private key to your laptop and keep it secure.
 8. Review the configuration and create the target group.
 
 ## Step 2: Create Application Load Balancer
-![CREATE-LB](images/lb)
+![CREATE-LB](images/lb-configuration.png)
 1. In the EC2 console, select **Load Balancers** under **Load Balancing**.
 2. Click **Create Load Balancer**.
 3. Select **Application Load Balancer**.
