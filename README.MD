@@ -619,9 +619,12 @@ Dynatrace is used to monitor both frontend and backend EC2 instances.
 
 1. Log in to the Dynatrace website.
 2. Open the left-side navigation menu.
+
+![infrastructure & operations](images/Screenshot%202026-12-09%20at%204.53.14 PM.png)
 3. Select **Infrastructure & Operations**.
 4. Navigate to **Hosts**.
 5. Click the **Install OneAgent** button.
+![insall one agesnt](images/Screenshot%202026-12-09%20at%204.55.18 PM.png)
 
 ## Step 2: Configure OneAgent Installation
 
@@ -634,6 +637,8 @@ In the Install OneAgent window, select:
 
 Click Next.
 
+
+![token](images/Screenshot%202026-12-09%20at%204.58.21 PM.png)
 Generate the required installation token.
 
 ## Step 3: Download OneAgent
@@ -700,7 +705,7 @@ Check the host details and monitoring status.
 # 12. Dynatrace Log Monitoring
 
 Dynatrace can be used to investigate application logs from both EC2 instances.
-
+![open-logs](images/Screenshot%202026-12-09%20at%206.04.18 PM.png)
 ## Step 1: Open Logs
 
 1. Log in to Dynatrace.
