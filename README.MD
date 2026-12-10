@@ -16,7 +16,11 @@ The application uses:
 
 Nginx works as a reverse proxy to forward API requests from the frontend to the backend. Dynatrace is used to monitor EC2 infrastructure and collect application logs.
 
-## 2. Project Architecture
+TRAFFIC FLOW 
+![FLOW](images/TRAFFIC-FLOW.png)
+
+## 2. Project Architecture 
+![project-architecture](images/projec-architecture.png)
 
 ### AWS Infrastructure
 
